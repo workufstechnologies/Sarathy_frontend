@@ -3461,9 +3461,10 @@ export class Student_Service {
   Search_Department_User_Typeahead_student(
     Branch_Id,
     Dept_Id,
-    User_name,
-    Login_User_Id
+    Login_User_Id,
+    User_name
   ): Observable<any> {
+    debugger
     return this.http.get(
       environment.BasePath +
       "Department/Search_Department_User_Typeahead_student/" +
@@ -3471,9 +3472,9 @@ export class Student_Service {
       "/" +
       Dept_Id +
       "/" +
-      User_name +
+      Login_User_Id +
       "/" +
-      Login_User_Id
+      User_name
     );
   }
   Search_DSEUser_Typeahead(

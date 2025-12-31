@@ -10787,10 +10787,12 @@ export class StudentComponent implements OnInit {
         ) {
           this.issLoading = true;
           this.Followup_Users_Data_t_Filter = [];
+          debugger
           this.Student_Service_.Search_Department_User_Typeahead_student(
             this.FollowUp_Branch_.Branch_Id,
             this.FollowUp_Department_.Department_Id,
-            Value, this.Login_User_Id
+            this.Login_User_Id,
+            Value
           ).subscribe(
             (Rows) => {
               debugger;
