@@ -3682,6 +3682,7 @@ export class StudentComponent implements OnInit {
   }
   // Add this new simple method
   Set_Default_Branch_Department() {
+    debugger
     // Load branches if not already loaded
     if (!this.Followup_Branch_Data || this.Followup_Branch_Data.length === 0) {
       this.Student_Service_.Search_Branch_Typeahead("").subscribe(
@@ -3721,6 +3722,7 @@ export class StudentComponent implements OnInit {
 
 
   Load_Department_For_Branch() {
+    debugger
     this.Student_Service_.Search_Chanel_Department_Typeahead(
       this.FollowUp_Branch_.Branch_Id,
       this.Login_User,
@@ -3750,9 +3752,10 @@ export class StudentComponent implements OnInit {
   // Add this new method to load and set default user
   Load_Default_User() {
     debugger
-    this.Student_Service_.Search_Department_User_Typeahead(
+    this.Student_Service_.Search_Department_User_Typeahead_student(
       this.FollowUp_Branch_.Branch_Id,
       this.FollowUp_Department_.Department_Id,
+      this.Login_User,
       ""
     ).subscribe(
       (Rows) => {
